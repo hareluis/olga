@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Olga ❤️ Javi</title>
+  <meta name="description" content="Una experiencia romántica y dinámica para Olga y Javi" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="background">
+    <canvas id="heartsCanvas" aria-hidden="true"></canvas>
+    <div class="gradient"></div>
+    <div class="glow"></div>
+    <!-- Ositos GIF flotantes -->
+    <div class="bears" aria-hidden="true">
+      <img class="bear bear-1" src="https://media.giphy.com/media/3oz8xLd9DJq2l2VFtu/giphy.gif" alt="oso tierno" />
+      <img class="bear bear-2" src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" alt="oso tierno" />
+      <img class="bear bear-3" src="https://media.giphy.com/media/l0ExncehJzexFpRHq/giphy.gif" alt="oso tierno" />
+      <img class="bear bear-4" src="https://media.giphy.com/media/3ov9k2X1xVw4zNqabu/giphy.gif" alt="oso tierno" />
+      <img class="bear bear-5" src="https://media.giphy.com/media/xUPGcj7K1j4y8N7GYE/giphy.gif" alt="oso tierno" />
+    </div>
+    <!-- Ositos de amor con mensaje -->
+    <div class="love-bears" aria-hidden="true">
+      <div class="love-bear track-1">
+        <img class="gif" src="https://media.giphy.com/media/3oz8xLd9DJq2l2VFtu/giphy.gif" alt="osito de amor" />
+        <div class="bubble">Te amo Olga</div>
+      </div>
+      <div class="love-bear track-2">
+        <img class="gif" src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" alt="osito de amor" />
+        <div class="bubble">Te amo Olga</div>
+      </div>
+      <div class="love-bear track-3">
+        <img class="gif" src="https://media.giphy.com/media/l0ExncehJzexFpRHq/giphy.gif" alt="osito de amor" />
+        <div class="bubble">Te amo Olga</div>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="logo" aria-label="Olga y Javi">OJ</div>
+    <nav class="nav">
+      <button class="nav-btn" data-target="#inicio">Inicio</button>
+      <button class="nav-btn" data-target="#historia">Historia</button>
+      <button class="nav-btn" data-target="#promesas">Promesas</button>
+      <button class="nav-btn" data-target="#galeria">Galería</button>
+    </nav>
+    <div class="audio-controls" aria-label="Controles de música">
+      <button id="playPause" class="btn">▶︎</button>
+      <input id="seek" type="range" min="0" max="100" value="0" aria-label="Progreso" />
+      <input id="volume" type="range" min="0" max="1" step="0.01" value="0.6" aria-label="Volumen" />
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="section hero">
+      <h1 class="title motion-text"><span>Olga</span> <span class="heart">❤</span> <span>Javi</span></h1>
+      <p class="subtitle motion-subtext">Esta página late por ti, Olga. Cada línea, cada color y cada nota es un susurro de Javi: te quiero.</p>
+      <div class="cta">
+        <button id="btnDescubre" class="btn btn-primary">Descubre nuestro destino</button>
+      </div>
+    </section>
+
+    <section id="historia" class="section">
+      <h2>Nuestra historia</h2>
+      <p>
+        Desde el primer momento en que te vi, Olga, el mundo se llenó de colores que no conocía.
+        Javi supo que había encontrado un hogar en tu mirada. Esta página es un pequeño universo
+        donde nuestras risas, abrazos y sueños bailan juntos.
+      </p>
+      <div class="timeline">
+        <div class="event">
+          <div class="event-dot"></div>
+          <div class="event-card">
+            <h3>El primer hola</h3>
+            <p>Un mensaje tímido, una chispa sincera. El inicio de todo lo bonito.</p>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-dot"></div>
+          <div class="event-card">
+            <h3>La primera risa</h3>
+            <p>Reímos sin saber por qué; era el corazón hablando por nosotros.</p>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-dot"></div>
+          <div class="event-card">
+            <h3>La primera promesa</h3>
+            <p>Prometimos cuidarnos, escucharnos y ser refugio uno del otro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promesas" class="section section-soft">
+      <h2>Promesas de Javi para Olga</h2>
+      <ul class="promises">
+        <li data-emoji="💐">Cuidar cada detalle que te dibuja una sonrisa.</li>
+        <li data-emoji="🌙">Acompañarte en los días claros y en las noches largas.</li>
+        <li data-emoji="📝">Escribir contigo una historia que valga la pena contar.</li>
+        <li data-emoji="🎵">Poner banda sonora a nuestros recuerdos.</li>
+        <li data-emoji="🏡">Ser tu lugar seguro, siempre.</li>
+      </ul>
+    </section>
+
+    <section id="galeria" class="section">
+      <h2>Nuestros momentos</h2>
+      <div class="gallery">
+        <figure class="card tilt">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Atardecer romántico" />
+          <figcaption>Atardeceres que abrazan.</figcaption>
+        </figure>
+        <figure class="card tilt">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop" alt="Camino juntos" />
+          <figcaption>Caminos que elegimos juntos.</figcaption>
+        </figure>
+        <figure class="card tilt">
+          <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?q=80&w=1200&auto=format&fit=crop" alt="Café y charla" />
+          <figcaption>Charlas que se quedan.</figcaption>
+        </figure>
+      </div>
+    </section>
+  <!-- Modal Destino: imagen de familia a pantalla completa -->
+    <div id="destinoModal" class="modal" aria-hidden="true" role="dialog" aria-label="Nuestro destino">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div class="modal-content" role="document">
+        <button class="modal-close" aria-label="Cerrar" data-close="true">×</button>
+        <figure class="modal-figure">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1600&auto=format&fit=crop" alt="Nuestro destino: una familia feliz" />
+          <figcaption>Nuestro destino: una familia, tú y yo cuidando nuestro pequeño universo.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Hecho con amor por Javi para Olga • <span id="year"></span></p>
+  </footer>
+
+  <audio id="audio" preload="auto" loop autoplay playsinline>
+    <source src="rana.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio HTML5.
+  </audio>
+  <script>
+    // Intento de autoplay al cargar (puede fallar por políticas del navegador)
+    window.addEventListener('DOMContentLoaded', () => {
+      const audio = document.getElementById('audio');
+      const playPause = document.getElementById('playPause');
+      audio.volume = 0.6;
+      audio.play().then(() => { if (playPause) playPause.textContent = '⏸'; }).catch(() => {
+        // Si falla, la primera interacción desbloquea el audio
+        const unlock = () => {
+          audio.play().then(() => { if (playPause) playPause.textContent = '⏸'; }).catch(()=>{});
+          window.removeEventListener('click', unlock);
+          window.removeEventListener('keydown', unlock);
+          window.removeEventListener('touchstart', unlock);
+        };
+        window.addEventListener('click', unlock, { once: true });
+        window.addEventListener('keydown', unlock, { once: true });
+        window.addEventListener('touchstart', unlock, { once: true });
+      });
+    });
+  </script>
+
+  <script src="script.js"></script>
+  <!-- Estilos del modal de destino -->
+  <style>
+    .modal { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; z-index: 50; }
+    .modal.open { display: flex; }
+    .modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,0.6); backdrop-filter: blur(4px); }
+    .modal-content { position: relative; z-index: 1; max-width: min(92vw, 1100px); border-radius: 16px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.06); animation: zoomIn .4s ease; }
+    .modal-figure { margin: 0; }
+    .modal-figure img { width: 100%; height: min(72vh, 820px); object-fit: cover; display: block; }
+    .modal-figure figcaption { padding: 10px 14px; color: var(--light); background: rgba(0,0,0,0.25); }
+    .modal-close { position: absolute; top: 8px; right: 8px; background: rgba(0,0,0,0.35); color: #fff; border: 1px solid rgba(255,255,255,0.2); border-radius: 999px; width: 36px; height: 36px; font-size: 20px; line-height: 34px; cursor: pointer; }
+    @keyframes zoomIn { from { transform: scale(0.96); opacity: 0 } to { transform: scale(1); opacity: 1 } }
+  </style>
+
+  <!-- Estilos de ositos de amor con mensaje -->
+  <style>
+    .love-bears { position: absolute; inset: 0; pointer-events: none; z-index: -1; overflow: hidden; }
+    .love-bear { position: absolute; left: -30vw; display: flex; align-items: center; gap: 10px; animation: bear-run 18s linear infinite; }
+    .love-bear.track-1 { top: 18%; animation-delay: 0s; }
+    .love-bear.track-2 { top: 44%; animation-delay: 6s; }
+    .love-bear.track-3 { top: 70%; animation-delay: 12s; }
+    .love-bear .gif { width: 84px; height: auto; filter: drop-shadow(0 6px 16px rgba(0,0,0,0.35)); animation: bob 2.8s ease-in-out infinite; }
+    .love-bear .bubble { font-family: 'Great Vibes', cursive; font-size: clamp(20px, 4vw, 42px); color: #fff; background: rgba(255, 111, 181, 0.88); border: 1px solid rgba(255,255,255,0.28); padding: 6px 14px; border-radius: 999px; box-shadow: 0 6px 20px rgba(255, 111, 181, 0.35); text-shadow: 0 2px 10px rgba(0,0,0,0.35); white-space: nowrap; }
+    @keyframes bear-run { 0% { transform: translateX(0); } 100% { transform: translateX(140vw); } }
+    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  </style>
+
+  <!-- Lógica del modal de destino -->
+  <script>
+    (function(){
+      const modal = document.getElementById('destinoModal');
+      const btn = document.getElementById('btnDescubre');
+      const audio = document.getElementById('audio');
+      const playPause = document.getElementById('playPause');
+
+      function openModal() {
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+        // Asegura música de fondo al abrir
+        if (audio) {
+          audio.play().then(() => { if (playPause) playPause.textContent = '⏸'; }).catch(()=>{});
+        }
+      }
+      function closeModal() {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+
+      if (btn && modal) {
+        btn.addEventListener('click', openModal);
+        modal.addEventListener('click', (e) => { if (e.target && e.target.dataset && e.target.dataset.close === 'true') closeModal(); });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+      }
+    })();
+  </script>
+</body>
+</html>
